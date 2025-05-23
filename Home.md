@@ -6,11 +6,11 @@
 - [x] Définir l'architecture globale des microservices
 - [ ] Réaliser les diagrammes de conception :
   - [x] Diagramme d'architecture système
-  - [ ] Modélisation des bases de données (MCD/MLD)
+  - [x] Modélisation des bases de données (MCD/MLD)
   - [ ] Diagrammes de flux de données
   - [ ] Diagrammes de déploiement
-- [ ] Choisir les technologies pour chaque composant :
-  - [ ] Langages de programmation pour les APIs
+- [x] Choisir les technologies pour chaque composant :
+  - [x] Langages de programmation pour les APIs
   - [ ] Bases de données pour chaque service
   - [ ] Message broker pour la communication inter-services
   - [ ] Outils de monitoring
