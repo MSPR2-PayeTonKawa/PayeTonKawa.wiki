@@ -5,7 +5,7 @@
 - [x] Identifier les besoins fonctionnels et techniques précis
 - [x] Définir l'architecture globale des microservices
 - [ ] Réaliser les diagrammes de conception :
-  - [ ] Diagramme d'architecture système
+  - [x] Diagramme d'architecture système
   - [ ] Diagrammes UML :
     - [ ] Diagrammes de classes pour chaque service
     - [ ] Diagrammes de séquence pour les interactions entre services
