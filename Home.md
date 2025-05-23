@@ -1,7 +1,7 @@
 # Liste des tâches pour le projet PayeTonKawa
 
 ## Phase 1 : Analyse et conception
-- [ ] Analyser le cahier des charges en détail
+- [x] Analyser le cahier des charges en détail
 - [ ] Identifier les besoins fonctionnels et techniques précis
 - [ ] Définir l'architecture globale des microservices
 - [ ] Réaliser les diagrammes de conception :
