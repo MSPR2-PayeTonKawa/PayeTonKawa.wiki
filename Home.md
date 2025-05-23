@@ -2,7 +2,7 @@
 
 ## Phase 1 : Analyse et conception
 - [x] Analyser le cahier des charges en détail
-- [ ] Identifier les besoins fonctionnels et techniques précis
+- [x] Identifier les besoins fonctionnels et techniques précis
 - [ ] Définir l'architecture globale des microservices
 - [ ] Réaliser les diagrammes de conception :
   - [ ] Diagramme d'architecture système
